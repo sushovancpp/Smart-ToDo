@@ -136,8 +136,3 @@ Frontend runs on http://localhost:3000
 Sushovan Masanta  
 CSE Student | Full Stack Developer  
 GitHub: https://github.com/sushovancpp
-
----
-
-⭐ This project is final-year and resume ready.
-EOF
